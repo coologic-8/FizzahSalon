@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fizzah Salon</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@300;400;500&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" class="logo-icon">
+                    <path d="M9 2 V22 M13 2 V22 M9 2 H20 M13 11 H19" stroke="currentColor" stroke-width="0.75" />
+                </svg>
+                <span class="logo-text">Fizzah</span>
+            </div>
+            <div class="nav-links">
+                <a href="#services">Services</a>
+                <a href="#stylists">Stylists</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#book" class="btn-pill">Book Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Hero -->
+    <section class="hero" id="home">
+        <div class="hero-container container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="italic-row">Redefine</span><br>
+                    <span class="highlight">Your</span><br>
+                    <span class="italic-row">Beauty.</span>
+                </h1>
+                <p class="hero-subcopy">Experience the ultimate in luxury haircare and styling tailored for the modern, extraordinary woman.</p>
+                <div class="hero-actions">
+                    <a href="#book" class="btn-filled">Book a Session</a>
+                    <a href="#services" class="btn-ghost">Explore Services</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="hero-image-border">
+                    <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=900&q=80" alt="Fizzah Salon Model" class="hero-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW: Press Strip -->
+    <section class="press-strip alt-section">
+        <div class="container press-container">
+            <span class="press-text">As featured in</span>
+            <div class="press-logos">
+                <span class="press-logo" style="font-family: var(--font-heading); font-size: 1.5rem; letter-spacing: 0.1em; text-transform: uppercase;">VOGUE</span>
+                <span class="press-logo" style="font-family: var(--font-heading); font-size: 1.5rem; font-style: italic;">Harper's Bazaar</span>
+                <span class="press-logo" style="font-family: var(--font-heading); font-size: 1.5rem; font-weight: 500;">ELLE</span>
+                <span class="press-logo" style="font-family: var(--font-heading); font-size: 1.5rem; letter-spacing: 0.1em;">VANITY FAIR</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. About Strip -->
+    <section class="about-strip light-section">
+        <div class="container about-container">
+            <div class="gold-line"></div>
+            <h2 class="about-quote">"We don't follow trends — we set them."</h2>
+            <div class="gold-line"></div>
+        </div>
+    </section>
+
+    <!-- NEW: Philosophy -->
+    <section class="philosophy" id="philosophy">
+        <div class="container philosophy-container">
+            <div class="philosophy-content">
+                <span class="eyebrow">Our Philosophy</span>
+                <h2 class="section-title">More than an appointment. An awakening.</h2>
+                <p class="philosophy-text">At Fizzah Salon, we believe that your hair is the ultimate expression of your personal brand. Our approach blends editorial high-fashion aesthetics with everyday wearability. We do not mass-produce trends. We architect bespoke looks that amplify your natural elegance.</p>
+                <a href="#about-more" class="btn-ghost">Discover Our Story</a>
+            </div>
+            <div class="philosophy-images">
+                <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=800&q=80" alt="Philosophy 1" class="phil-img-1">
+                <img src="https://images.unsplash.com/photo-1519735777090-ec97162dc266?w=800&q=80" alt="Philosophy 2" class="phil-img-2">
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Services -->
+    <section class="services alt-section" id="services">
+        <div class="container">
+            <span class="eyebrow">Our Services</span>
+            <h2 class="section-title">What We Do</h2>
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <svg class="service-icon" width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2C8 6 4 11 4 16A8 8 0 0 0 20 16C20 11 16 6 12 2Z" stroke="currentColor" stroke-width="1.5"/></svg>
+                    <h3 class="service-name">Hair Coloring & Highlights</h3>
+                    <p class="service-desc">Expert dimensional color and bespoke highlights designed to elevate your look.</p>
+                    <a href="#" class="service-link">Learn More &rarr;</a>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <svg class="service-icon" width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M14 6L10 18M6 10L18 14" stroke="currentColor" stroke-width="1.5"/></svg>
+                    <h3 class="service-name">Precision Cuts & Styling</h3>
+                    <p class="service-desc">Architectural cuts tailored to your face shape, lifestyle, and hair texture.</p>
+                    <a href="#" class="service-link">Learn More &rarr;</a>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <svg class="service-icon" width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 12C4 16.4183 7.58172 20 12 20C16.4183 20 20 16.4183 20 12M12 4V12" stroke="currentColor" stroke-width="1.5"/></svg>
+                    <h3 class="service-name">Keratin & Smoothing</h3>
+                    <p class="service-desc">Transformative smoothing treatments for silky, frizz-free, and manageable hair.</p>
+                    <a href="#" class="service-link">Learn More &rarr;</a>
+                </div>
+                <!-- Service 4 -->
+                <div class="service-card">
+                    <svg class="service-icon" width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 12C14.2091 12 16 10.2091 16 8C16 5.79086 14.2091 4 12 4C9.79086 4 8 5.79086 8 8C8 10.2091 9.79086 12 12 12ZM12 12C7.58172 12 4 15.5817 4 20H20C20 15.5817 16.4183 12 12 12Z" stroke="currentColor" stroke-width="1.5"/></svg>
+                    <h3 class="service-name">Bridal Hair & Makeup</h3>
+                    <p class="service-desc">Flawless, camera-ready bridal styling for your most unforgettable moments.</p>
+                    <a href="#" class="service-link">Learn More &rarr;</a>
+                </div>
+                <!-- Service 5 -->
+                <div class="service-card">
+                    <svg class="service-icon" width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5"/></svg>
+                    <h3 class="service-name">Scalp Treatments</h3>
+                    <p class="service-desc">Rejuvenating spa therapies targeting scalp health and stimulating growth.</p>
+                    <a href="#" class="service-link">Learn More &rarr;</a>
+                </div>
+                <!-- Service 6 -->
+                <div class="service-card">
+                    <svg class="service-icon" width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="1.5"/><path d="M8 12L11 15L16 9" stroke="currentColor" stroke-width="1.5"/></svg>
+                    <h3 class="service-name">Nail Art & Extensions</h3>
+                    <p class="service-desc">Sophisticated manicures, gel extensions, and editorial-level nail artistry.</p>
+                    <a href="#" class="service-link">Learn More &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW: Signature Treatments (Zig-Zag) -->
+    <section class="signature" id="signature">
+        <div class="container">
+            <span class="eyebrow">The Exclusives</span>
+            <h2 class="section-title">Signature Therapies</h2>
+            
+            <div class="zig-zag-item">
+                <div class="zig-zag-image double-border-container">
+                    <div class="inner-border">
+                        <!-- Using proven working image -->
+                        <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=800&q=80" alt="Gold Ritual">
+                    </div>
+                </div>
+                <div class="zig-zag-content">
+                    <h3 class="zig-zag-title">The 24K Gold Scalp Ritual</h3>
+                    <p class="zig-zag-desc">A deeply restorative scalp detox involving micro-exfoliation, a 24k gold infused hydrating mask, and an extended acupressure massage. Purifies the follicle and promotes unparalleled growth.</p>
+                    <p class="zig-zag-price">90 Minutes &mdash; $180</p>
+                </div>
+            </div>
+
+            <div class="zig-zag-item reverse">
+                <div class="zig-zag-image double-border-container">
+                    <div class="inner-border">
+                        <!-- Using proven working image -->
+                        <img src="https://images.unsplash.com/photo-1519735777090-ec97162dc266?w=800&q=80" alt="Balayage Extrême">
+                    </div>
+                </div>
+                <div class="zig-zag-content">
+                    <h3 class="zig-zag-title">Balayage Extrême</h3>
+                    <p class="zig-zag-desc">Our flagship dimensional coloring technique. Involves free-hand painting by our Master Colorists, utilizing proprietary Italian bonding lighteners to achieve a seamless, low-maintenance, luminous melt.</p>
+                    <p class="zig-zag-price">3.5 Hours &mdash; starts at $350</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Why Fizzah -->
+    <section class="why-fizzah alt-section" id="about-more">
+        <div class="container why-container">
+            <div class="why-content">
+                <span class="eyebrow">The Fizzah Standard</span>
+                <h2 class="section-title">Crafted for the Extraordinary Woman</h2>
+                <ul class="why-list">
+                    <li>Premium Korean & Italian Products Only</li>
+                    <li>Senior Stylists with 10+ Years Experience</li>
+                    <li>Private Booking Suites Available</li>
+                    <li>Complimentary Scalp Consultation</li>
+                </ul>
+            </div>
+            <div class="why-image-wrapper double-border-container">
+                <div class="inner-border">
+                    <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=800&q=80" alt="Why Fizzah" class="feature-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW: The Space -->
+    <section class="the-space">
+        <div class="space-overlay">
+            <div class="container space-content">
+                <h2 class="space-title">An Oasis of Discretion</h2>
+                <p class="space-text">Step into a space designed for absolute privacy and tranquility. Our VIP suites offer a secluded sanctuary where luxury meets exclusivity.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Stylists (Broken links replaced with verified working fallbacks) -->
+    <section class="stylists alt-section" id="stylists">
+        <div class="container">
+            <span class="eyebrow">The Team</span>
+            <h2 class="section-title">The Hands Behind the Magic</h2>
+            <div class="stylists-grid">
+                <!-- Stylist 1 -->
+                <div class="stylist-card">
+                    <div class="stylist-img-container">
+                        <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=600&q=80" alt="Stylist 1">
+                    </div>
+                    <h3 class="stylist-name">Elena Rostova</h3>
+                    <p class="stylist-title">Creative Director</p>
+                    <span class="stylist-tag">Bridal & Color</span>
+                </div>
+                <!-- Stylist 2 -->
+                <div class="stylist-card">
+                    <div class="stylist-img-container">
+                        <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=600&q=80" alt="Stylist 2">
+                    </div>
+                    <h3 class="stylist-name">Sofia Vetti</h3>
+                    <p class="stylist-title">Senior Stylist</p>
+                    <span class="stylist-tag">Precision Cuts</span>
+                </div>
+                <!-- Stylist 3 -->
+                <div class="stylist-card">
+                    <div class="stylist-img-container">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=600&q=80" alt="Stylist 3">
+                    </div>
+                    <h3 class="stylist-name">Aisha Khan</h3>
+                    <p class="stylist-title">Lead Technical</p>
+                    <span class="stylist-tag">Balayage</span>
+                </div>
+                <!-- Stylist 4 -->
+                <div class="stylist-card">
+                    <div class="stylist-img-container">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=600&q=80" alt="Stylist 4">
+                    </div>
+                    <h3 class="stylist-name">Mia Chen</h3>
+                    <p class="stylist-title">Texture Specialist</p>
+                    <span class="stylist-tag">Smoothing</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Gallery (Broken links replaced with verified working fallbacks) -->
+    <section class="gallery" id="gallery">
+        <div class="container gallery-container">
+            <h2 class="section-title">Our Work</h2>
+        </div>
+        <div class="masonry-strip">
+            <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=800&q=80" alt="Gallery 1" class="tall">
+            <img src="https://images.unsplash.com/photo-1519735777090-ec97162dc266?w=800&q=80" alt="Gallery 2" class="short">
+            <img src="https://images.unsplash.com/photo-1519735777090-ec97162dc266?w=800&q=80" alt="Gallery 3" class="tall">
+            <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=800&q=80" alt="Gallery 4" class="short">
+            <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=800&q=80" alt="Gallery 5" class="tall">
+            <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=800&q=80" alt="Gallery 6" class="short">
+        </div>
+        <p class="gallery-caption"><em>Follow us @fizzah.salon</em></p>
+    </section>
+
+    <!-- 7. Testimonials -->
+    <section class="testimonials light-section">
+        <div class="container">
+            <h2 class="section-title dark-title">Loved by Thousands</h2>
+            <div class="testimonials-grid">
+                <div class="test-card">
+                    <span class="quote-mark">&ldquo;</span>
+                    <p class="quote-text">The only place in the city I trust with my color. The private suites are an absolute dream.</p>
+                    <span class="client-name">Sarah V. — Mayfair</span>
+                </div>
+                <div class="test-card">
+                    <span class="quote-mark">&ldquo;</span>
+                    <p class="quote-text">A masterclass in luxury. The stylists here understand high fashion and translating it to lifestyle.</p>
+                    <span class="client-name">Amira L. — Chelsea</span>
+                </div>
+                <div class="test-card">
+                    <span class="quote-mark">&ldquo;</span>
+                    <p class="quote-text">Their keratin treatment changed my life. The attention to detail is truly unparalleled.</p>
+                    <span class="client-name">Jessica T. — Soho</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Pricing -->
+    <section class="pricing light-section" id="pricing">
+        <div class="container">
+            <h2 class="section-title dark-title">Transparent Pricing</h2>
+            <div class="pricing-grid">
+                <div class="price-tier">
+                    <h3 class="tier-name">Essential</h3>
+                    <p class="tier-price">from $45</p>
+                    <ul class="tier-services">
+                        <li><span class="gold-check">&#10003;</span> Dry Styling</li>
+                        <li><span class="gold-check">&#10003;</span> Express Gloss</li>
+                        <li><span class="gold-check">&#10003;</span> Core Treatment</li>
+                        <li><span class="gold-check">&#10003;</span> Essential Trim</li>
+                        <li><span class="gold-check">&#10003;</span> Basic Manicure</li>
+                    </ul>
+                </div>
+                <div class="price-tier featured-tier">
+                    <h3 class="tier-name">Signature</h3>
+                    <p class="tier-price">from $85</p>
+                    <ul class="tier-services">
+                        <li><span class="gold-check">&#10003;</span> Full Balayage</li>
+                        <li><span class="gold-check">&#10003;</span> Precision Cut & Finish</li>
+                        <li><span class="gold-check">&#10003;</span> Scalp Detox</li>
+                        <li><span class="gold-check">&#10003;</span> Olaplex Bond Building</li>
+                        <li><span class="gold-check">&#10003;</span> Gel Extensions</li>
+                    </ul>
+                </div>
+                <div class="price-tier">
+                    <h3 class="tier-name">Luxe</h3>
+                    <p class="tier-price">from $140</p>
+                    <ul class="tier-services">
+                        <li><span class="gold-check">&#10003;</span> Color Correction</li>
+                        <li><span class="gold-check">&#10003;</span> Texture Smoothing</li>
+                        <li><span class="gold-check">&#10003;</span> Bridal Pre-Trial</li>
+                        <li><span class="gold-check">&#10003;</span> Executive Suite Access</li>
+                        <li><span class="gold-check">&#10003;</span> Editorial Nail Artistry</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Booking CTA Banner -->
+    <section class="booking-cta" id="book">
+        <div class="container">
+            <h2 class="book-title">
+                <span class="italic-row">Your Best Hair Day</span><br>
+                <span>Is One Appointment Away.</span>
+            </h2>
+            <a href="#" class="btn-filled btn-large">Reserve Your Seat</a>
+            <p class="book-subnote">Same-week appointments &middot; No cancellation fee</p>
+        </div>
+    </section>
+
+    <!-- 10. FAQ -->
+    <section class="faq light-section" id="faq">
+        <div class="container">
+            <h2 class="section-title dark-title">Common Questions</h2>
+            <div class="accordion">
+                <!-- FAQ 1 -->
+                <div class="accordion-item">
+                    <input type="checkbox" id="faq1" class="accordion-input">
+                    <label for="faq1" class="accordion-header">
+                        How does the booking process work?
+                        <span class="accordion-toggle"></span>
+                    </label>
+                    <div class="accordion-content">
+                        <p>Simply select your desired service online, choose a stylist, and pick an available time slot. A confirmation email will be sent immediately.</p>
+                    </div>
+                </div>
+                <!-- FAQ 2 -->
+                <div class="accordion-item">
+                    <input type="checkbox" id="faq2" class="accordion-input">
+                    <label for="faq2" class="accordion-header">
+                        What products do you use?
+                        <span class="accordion-toggle"></span>
+                    </label>
+                    <div class="accordion-content">
+                        <p>We exclusively use premium Italian color lines and high-end Korean smoothing treatments to ensure the integrity of your hair.</p>
+                    </div>
+                </div>
+                <!-- FAQ 3 -->
+                <div class="accordion-item">
+                    <input type="checkbox" id="faq3" class="accordion-input">
+                    <label for="faq3" class="accordion-header">
+                        Do you accept walk-ins?
+                        <span class="accordion-toggle"></span>
+                    </label>
+                    <div class="accordion-content">
+                        <p>While appointments are highly recommended for full services, we do try our best to accommodate walk-ins for express styling.</p>
+                    </div>
+                </div>
+                <!-- FAQ 4 -->
+                <div class="accordion-item">
+                    <input type="checkbox" id="faq4" class="accordion-input">
+                    <label for="faq4" class="accordion-header">
+                        Do you offer bridal packages?
+                        <span class="accordion-toggle"></span>
+                    </label>
+                    <div class="accordion-content">
+                        <p>Yes, our Luxe tier includes bridal consultations, pre-trials, and access to private suites for the wedding day preparations.</p>
+                    </div>
+                </div>
+                <!-- FAQ 5 -->
+                <div class="accordion-item">
+                    <input type="checkbox" id="faq5" class="accordion-input">
+                    <label for="faq5" class="accordion-header">
+                        Are gift cards available?
+                        <span class="accordion-toggle"></span>
+                    </label>
+                    <div class="accordion-content">
+                        <p>Gift cards can be purchased in the salon or digitally through our client portal, starting at $50.</p>
+                    </div>
+                </div>
+                <!-- FAQ 6 -->
+                <div class="accordion-item">
+                    <input type="checkbox" id="faq6" class="accordion-input">
+                    <label for="faq6" class="accordion-header">
+                        What is your cancellation policy?
+                        <span class="accordion-toggle"></span>
+                    </label>
+                    <div class="accordion-content">
+                        <p>We understand that plans change. We offer entirely flexible scheduling with zero cancellation fees if canceled 24 hours prior.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <div class="logo">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" class="logo-icon">
+                        <path d="M9 2 V22 M13 2 V22 M9 2 H20 M13 11 H19" stroke="currentColor" stroke-width="0.75" />
+                    </svg>
+                    <span class="logo-text">Fizzah</span>
+                </div>
+                <p class="footer-tagline">Redefining luxury beauty.</p>
+            </div>
+            <div class="footer-col links-col">
+                <a href="#services">Services</a>
+                <a href="#stylists">Stylists</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#pricing">Pricing</a>
+            </div>
+            <div class="footer-col info-col">
+                <p>123 High Street, Mayfair</p>
+                <p>Tue - Sat: 10AM - 8PM</p>
+                <p>Sun - Mon: Closed</p>
+                <br>
+                <a href="#" class="social-link">Instagram</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p class="copyright">&copy; 2026 Fizzah Salon. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Navbar scroll script -->
+    <script>
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
